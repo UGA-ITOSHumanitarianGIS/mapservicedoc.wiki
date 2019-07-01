@@ -5,7 +5,7 @@ This page is dedicated to using COD Map Services in a variety of platforms. For 
 # **July 1, 2019**
 
 
-Just added: Centroids for Admin boundaries with decimal degrees geographic coordinates in an AdminPoints layer. This was requested for use in visualization tools, reports or web or mobile applications. For example:
+Just added: Centroids for Admin boundaries with decimal degrees geographic coordinates in an AdminPoints layer is now available. This was requested for use in visualization tools, reports or web or mobile applications. For example:
 
 The Congo AdminPoints layer 
 
