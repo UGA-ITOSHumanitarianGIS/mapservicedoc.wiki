@@ -22,11 +22,13 @@ which may show centroids points in ArcGIS Online or other GIS application may sh
 
 =ImportJSON("https://gistmaps.itos.uga.edu/arcgis/rest/services/COD_External/COG_pcode/MapServer/4/query?where=OBJECTID+%3E+0&text=&objectIds=&time=&geometry=&geometryType=esriGeometryEnvelope&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&outFields=&returnGeometry=true&returnTrueCurves=false&maxAllowableOffset=&geometryPrecision=&outSR=&returnIdsOnly=false&returnCountOnly=false&orderByFields=&groupByFieldsForStatistics=&outStatistics=&returnZ=false&returnM=false&gdbVersion=&returnDistinctValues=false&resultOffset=&resultRecordCount=&queryByDistance=&returnExtentsOnly=false&datumTransformation=&parameterValues=&rangeValues=&f=pjson","","NoInherit,noTruncate")
 
-3. Choose Tools from the Google Sheets menu and click on the Script Editor option
+3. Choose Tools from the Google Sheets menu and click on the Script Editor option (this opens up another browser window).
 
 4. Replace the text on the page with the code from [Trevor Lohrbeer's code referenced from Tao Ren's blog](https://raw.githubusercontent.com/touren/YouTube_API/master/importJSON.gs)
 
-5. Rename the .gs file ImportJSON.gs 
+5. Rename the .gs file ImportJSON.gs (try renaming the project first by right clicking and choosing rename).
+
+6. Activate the tab with your new spreadsheet. The cell should now say "Loading...".
 
 
 
