@@ -30,6 +30,8 @@ which may show centroids points in ArcGIS Online or other GIS application may sh
 
 6. Activate the tab with your new spreadsheet. The cell should now say "Loading...".
 
+7. If the sheet is not refreshed then refresh the page manually. The data will show in the sheet as in the image above.
+
 
 
 
