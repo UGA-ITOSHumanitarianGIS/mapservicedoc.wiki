@@ -32,7 +32,9 @@ which may show centroids points in ArcGIS Online or other GIS application may sh
 
 7. If the sheet is not refreshed then refresh the page manually. The data will show in the sheet as in the image above.
 
+## **TIP**
 
+Save a template of the sheet for access on Mobile Devices. The Google Sheets version as of July 2019 does not support scripting, but will support editing so if your script is loaded in your template then all you need to do is switch the rest url in the cell with the ImportJSON reference and you viola! you have new data from the service loaded in your sheet on your mobile phone.
 
 
 
